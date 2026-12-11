@@ -14,16 +14,13 @@ const cursorText = it.extras.cursor_text;
 const red = it.ansi.base.red;
 const green = it.ansi.base.green;
 const yellow = it.ansi.base.yellow;
-const blue = it.ansi.base.blue;
 const magenta = it.ansi.base.magenta;
 const cyan = it.ansi.base.cyan;
 
 const redBr = it.ansi.bright.red;
 const greenBr = it.ansi.bright.green;
 const yellowBr = it.ansi.bright.yellow;
-const blueBr = it.ansi.bright.blue;
 const magentaBr = it.ansi.bright.magenta;
-const cyanBr = it.ansi.bright.cyan;
 
 const parse = (hex) =>
   hex
@@ -62,15 +59,12 @@ const warningBg = mix(yellow, bg, 0.12);
     "red": "<%= red %>",
     "green": "<%= green %>",
     "yellow": "<%= yellow %>",
-    "blue": "<%= blue %>",
     "magenta": "<%= magenta %>",
     "cyan": "<%= cyan %>",
     "brightRed": "<%= redBr %>",
     "brightGreen": "<%= greenBr %>",
     "brightYellow": "<%= yellowBr %>",
-    "brightBlue": "<%= blueBr %>",
     "brightMagenta": "<%= magentaBr %>",
-    "brightCyan": "<%= cyanBr %>",
     "customBg": "<%= customBg %>",
     "successBg": "<%= successBg %>",
     "errorBg": "<%= errorBg %>",
@@ -102,7 +96,7 @@ const warningBg = mix(yellow, bg, 0.12);
     "toolOutput": "muted",
 
     "mdHeading": "brightYellow",
-    "mdLink": "brightCyan",
+    "mdLink": "green",
     "mdLinkUrl": "dim",
     "mdCode": "brightGreen",
     "mdCodeBlock": "text",
@@ -121,9 +115,9 @@ const warningBg = mix(yellow, bg, 0.12);
     "syntaxFunction": "green",
     "syntaxVariable": "text",
     "syntaxString": "yellow",
-    "syntaxNumber": "brightCyan",
-    "syntaxType": "blue",
-    "syntaxOperator": "cyan",
+    "syntaxNumber": "cyan",
+    "syntaxType": "muted",
+    "syntaxOperator": "text",
     "syntaxPunctuation": "muted",
 
     "thinkingOff": "border",

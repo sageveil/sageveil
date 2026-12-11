@@ -27,3 +27,6 @@ bright7=<%= hex(it.ansi.bright.white) %>
 selection-foreground=<%= hex(it.ansi.base.white) %>
 selection-background=<%= hex(it.extras.highlight) %>
 cursor=<%= hex(it.extras.cursor_text) %> <%= hex(it.extras.cursor) %>
+jump-labels=<%= hex(it.ansi.base.black) %> <%= hex(it.ansi.base.magenta) %>
+search-box-match=<%= hex(it.ansi.base.black) %> <%= hex(it.ansi.base.magenta) %>
+urls=<%= hex(it.ansi.base.green) %>

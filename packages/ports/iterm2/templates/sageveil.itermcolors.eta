@@ -31,18 +31,18 @@ const ansi = [
 const entries = [];
 ansi.forEach((hex, i) => entries.push(colorEntry(`Ansi ${i} Color`, hex)));
 entries.push(colorEntry('Background Color', it.ansi.base.black));
-entries.push(colorEntry('Badge Color', it.ansi.base.red));
+entries.push(colorEntry('Badge Color', it.ansi.base.magenta));
 entries.push(colorEntry('Bold Color', it.ansi.bright.white));
 entries.push(colorEntry('Cursor Color', it.extras.cursor));
 entries.push(colorEntry('Cursor Guide Color', it.extras.overlay));
 entries.push(colorEntry('Cursor Text Color', it.extras.cursor_text));
 entries.push(colorEntry('Foreground Color', it.ansi.base.white));
-entries.push(colorEntry('Link Color', it.ansi.base.cyan));
+entries.push(colorEntry('Link Color', it.ansi.base.green));
 entries.push(colorEntry('Match Background Color', it.extras.highlight));
 entries.push(colorEntry('Selected Text Color', it.ansi.base.white));
 entries.push(colorEntry('Selection Color', it.extras.highlight));
 entries.push(colorEntry('Tab Color', it.extras.surface));
-entries.push(colorEntry('Underline Color', it.ansi.base.cyan));
+entries.push(colorEntry('Underline Color', it.ansi.base.green));
 %><?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">

@@ -17,7 +17,7 @@ return function(opts)
 		MiniClueNextKey = { fg = palette.yellow_bright, bold = bold },
 		MiniClueNextKeyWithPostkeys = { fg = palette.yellow, bold = bold },
 		MiniClueSeparator = { fg = palette.dim },
-		MiniClueTitle = { fg = palette.cyan, bg = palette.overlay, bold = bold, transparent_bg = true },
+		MiniClueTitle = { fg = palette.green_bright, bg = palette.overlay, bold = bold, transparent_bg = true },
 
 		-- mini.cmdline
 		MiniCmdlinePeekBorder = { fg = palette.border, bg = palette.overlay, transparent_bg = true },
@@ -25,7 +25,7 @@ return function(opts)
 		MiniCmdlinePeekNormal = { fg = palette.white, bg = palette.overlay, transparent_bg = true },
 		MiniCmdlinePeekSep = { fg = palette.border, bg = palette.overlay, transparent_bg = true },
 		MiniCmdlinePeekSign = { fg = palette.magenta, bg = palette.overlay, transparent_bg = true },
-		MiniCmdlinePeekTitle = { fg = palette.cyan, bg = palette.overlay, bold = bold, transparent_bg = true },
+		MiniCmdlinePeekTitle = { fg = palette.green_bright, bg = palette.overlay, bold = bold, transparent_bg = true },
 
 		-- mini.completion
 		MiniCompletionActiveParameter = { fg = palette.yellow_bright, bold = bold },
@@ -63,11 +63,11 @@ return function(opts)
 		MiniFilesBorder = { fg = palette.border, bg = palette.overlay, transparent_bg = true },
 		MiniFilesBorderModified = { fg = palette.yellow_bright, bg = palette.overlay, transparent_bg = true },
 		MiniFilesCursorLine = { bg = palette.highlight },
-		MiniFilesDirectory = { fg = palette.magenta },
+		MiniFilesDirectory = { fg = palette.green },
 		MiniFilesFile = { fg = palette.white },
 		MiniFilesNormal = { fg = palette.white, bg = palette.overlay, transparent_bg = true },
 		MiniFilesTitle = { fg = palette.muted, bg = palette.overlay, transparent_bg = true },
-		MiniFilesTitleFocused = { fg = palette.cyan, bg = palette.overlay, bold = bold, transparent_bg = true },
+		MiniFilesTitleFocused = { fg = palette.green_bright, bg = palette.overlay, bold = bold, transparent_bg = true },
 
 		-- mini.hipatterns
 		MiniHipatternsFixme = { fg = palette.red_bright, bold = bold },
@@ -109,7 +109,7 @@ return function(opts)
 		MiniNotifyBorder = { fg = palette.border, bg = palette.overlay, transparent_bg = true },
 		MiniNotifyLspProgress = { fg = palette.yellow_bright },
 		MiniNotifyNormal = { fg = palette.white, bg = palette.overlay, transparent_bg = true },
-		MiniNotifyTitle = { fg = palette.cyan, bg = palette.overlay, bold = bold, transparent_bg = true },
+		MiniNotifyTitle = { fg = palette.green_bright, bg = palette.overlay, bold = bold, transparent_bg = true },
 
 		-- mini.operators
 		MiniOperatorsExchangeFrom = { bg = palette.highlight },
@@ -117,20 +117,20 @@ return function(opts)
 		-- mini.pick
 		MiniPickBorder = { fg = palette.border, bg = palette.overlay, transparent_bg = true },
 		MiniPickBorderBusy = { fg = palette.yellow_bright, bg = palette.overlay, transparent_bg = true },
-		MiniPickBorderText = { fg = palette.magenta, bg = palette.overlay, bold = bold, transparent_bg = true },
-		MiniPickCursor = { fg = palette.black, bg = palette.magenta, bold = bold },
-		MiniPickIconDirectory = { fg = palette.blue },
+		MiniPickBorderText = { fg = palette.green_bright, bg = palette.overlay, bold = bold, transparent_bg = true },
+		MiniPickCursor = { fg = palette.black, bg = palette.green_bright, bold = bold },
+		MiniPickIconDirectory = { fg = palette.green },
 		MiniPickIconFile = { fg = palette.white },
-		MiniPickHeader = { fg = palette.cyan, bg = palette.overlay, bold = bold, transparent_bg = true },
+		MiniPickHeader = { fg = palette.green_bright, bg = palette.overlay, bold = bold, transparent_bg = true },
 		MiniPickMatchCurrent = { fg = palette.white, bg = palette.highlight, bold = bold },
-		MiniPickMatchMarked = { fg = palette.yellow_bright, bold = bold },
-		MiniPickMatchRanges = { fg = palette.magenta_bright, bold = bold },
+		MiniPickMatchMarked = { fg = palette.magenta, bold = bold },
+		MiniPickMatchRanges = { fg = palette.green_bright, bold = bold },
 		MiniPickNormal = { fg = palette.white, bg = palette.overlay, transparent_bg = true },
 		MiniPickPreviewLine = { bg = palette.highlight },
 		MiniPickPreviewRegion = { bg = palette.magenta, blend = 25 },
 		MiniPickPrompt = { fg = palette.white, bg = palette.overlay, transparent_bg = true },
-		MiniPickPromptCaret = { fg = palette.magenta_bright, bg = palette.overlay, transparent_bg = true },
-		MiniPickPromptPrefix = { fg = palette.magenta, bg = palette.overlay, bold = bold, transparent_bg = true },
+		MiniPickPromptCaret = { fg = palette.green_bright, bg = palette.overlay, transparent_bg = true },
+		MiniPickPromptPrefix = { fg = palette.green, bg = palette.overlay, bold = bold, transparent_bg = true },
 
 		-- mini.snippets
 		MiniSnippetsCurrent = { bg = palette.yellow, blend = 20 },
@@ -147,8 +147,8 @@ return function(opts)
 		MiniStarterItem = { fg = palette.white },
 		MiniStarterItemBullet = { fg = palette.magenta },
 		MiniStarterItemPrefix = { fg = palette.yellow },
-		MiniStarterSection = { fg = palette.cyan, bold = bold },
-		MiniStarterQuery = { fg = palette.yellow_bright, bold = bold },
+		MiniStarterSection = { fg = palette.green, bold = bold },
+		MiniStarterQuery = { fg = palette.green_bright, bold = bold },
 
 		-- mini.statusline
 		MiniStatuslineDevinfo = { fg = palette.magenta },
@@ -157,8 +157,8 @@ return function(opts)
 		MiniStatuslineInactive = { fg = palette.dim },
 		MiniStatuslineModeCommand = { fg = palette.red, bold = bold },
 		MiniStatuslineModeInsert = { fg = palette.yellow_bright, bold = bold },
-		MiniStatuslineModeNormal = { fg = palette.cyan, bold = bold },
-		MiniStatuslineModeOther = { fg = palette.blue, bold = bold },
+		MiniStatuslineModeNormal = { fg = palette.green, bold = bold },
+		MiniStatuslineModeOther = { fg = palette.muted, bold = bold },
 		MiniStatuslineModeReplace = { fg = palette.yellow, bold = bold },
 		MiniStatuslineModeVisual = { fg = palette.magenta, bold = bold },
 
@@ -166,18 +166,13 @@ return function(opts)
 		MiniSurround = { fg = palette.black, bg = palette.yellow_bright, bold = bold },
 
 		-- mini.tabline
-		MiniTablineCurrent = { fg = palette.magenta, bg = palette.surface, bold = bold, transparent_bg = true },
+		MiniTablineCurrent = { fg = palette.green_bright, bg = palette.highlight, bold = bold },
 		MiniTablineFill = { bg = palette.black, transparent_bg = true },
 		MiniTablineHidden = { fg = palette.dim, bg = palette.black, transparent_bg = true },
-		MiniTablineModifiedCurrent = {
-			fg = palette.yellow_bright,
-			bg = palette.surface,
-			bold = bold,
-			transparent_bg = true,
-		},
+		MiniTablineModifiedCurrent = { fg = palette.yellow_bright, bg = palette.highlight, bold = bold },
 		MiniTablineModifiedHidden = { fg = palette.yellow, bg = palette.black, transparent_bg = true },
 		MiniTablineModifiedVisible = { fg = palette.yellow, bg = palette.black, transparent_bg = true },
-		MiniTablineTabpagesection = { fg = palette.black, bg = palette.cyan, bold = bold },
+		MiniTablineTabpagesection = { fg = palette.black, bg = palette.green, bold = bold },
 		MiniTablineTrunc = { fg = palette.dim, bg = palette.black, transparent_bg = true },
 		MiniTablineVisible = { fg = palette.white, bg = palette.black, transparent_bg = true },
 

@@ -3,6 +3,7 @@ const white = it.ansi.base.white;
 const black = it.ansi.base.black;
 const surface = it.extras.surface;
 const dim = it.extras.dim;
+const muted = it.extras.muted;
 const border = it.extras.border;
 const green_bright = it.ansi.bright.green;
 const magenta = it.ansi.base.magenta;
@@ -21,42 +22,42 @@ k9s:
   prompt:
     fgColor: '<%= white %>'
     bgColor: '<%= surface %>'
-    suggestColor: '<%= cyan %>'
+    suggestColor: '<%= dim %>'
   help:
     fgColor: '<%= white %>'
     bgColor: '<%= black %>'
     sectionColor: '<%= green %>'
-    keyColor: '<%= cyan %>'
+    keyColor: '<%= magenta %>'
     numKeyColor: '<%= magenta_bright %>'
   frame:
     title:
       fgColor: '<%= green %>'
       bgColor: '<%= black %>'
       highlightColor: '<%= green_bright %>'
-      counterColor: '<%= yellow %>'
+      counterColor: '<%= cyan %>'
       filterColor: '<%= green %>'
     border:
       fgColor: '<%= border %>'
       focusColor: '<%= green %>'
     menu:
       fgColor: '<%= white %>'
-      keyColor: '<%= cyan %>'
+      keyColor: '<%= magenta %>'
       numKeyColor: '<%= magenta_bright %>'
     crumbs:
       fgColor: '<%= black %>'
       bgColor: '<%= green %>'
       activeColor: '<%= green_bright %>'
     status:
-      newColor: '<%= cyan %>'
-      modifyColor: '<%= cyan %>'
+      newColor: '<%= green %>'
+      modifyColor: '<%= yellow %>'
       addColor: '<%= green %>'
-      pendingColor: '<%= red %>'
+      pendingColor: '<%= yellow %>'
       errorColor: '<%= red %>'
       highlightColor: '<%= magenta_bright %>'
       killColor: '<%= magenta %>'
       completedColor: '<%= dim %>'
   info:
-    fgColor: '<%= red %>'
+    fgColor: '<%= magenta %>'
     sectionColor: '<%= white %>'
   views:
     table:
@@ -93,14 +94,14 @@ k9s:
           - '<%= yellow %>'
           - '<%= red %>'
     yaml:
-      keyColor: '<%= cyan %>'
+      keyColor: '<%= magenta %>'
       valueColor: '<%= white %>'
       colonColor: '<%= dim %>'
     logs:
       fgColor: '<%= white %>'
       bgColor: '<%= black %>'
       indicator:
-        fgColor: '<%= cyan %>'
+        fgColor: '<%= muted %>'
         bgColor: '<%= black %>'
         toggleOnColor: '<%= green %>'
         toggleOffColor: '<%= dim %>'

@@ -11,10 +11,10 @@ return function(opts)
 		ObsidianRightArrow = { bold = bold, fg = palette.yellow_bright },
 		ObsidianTilde = { bold = bold, fg = palette.red_bright },
 		ObsidianImportant = { bold = bold, fg = palette.red },
-		ObsidianBullet = { bold = bold, fg = palette.blue },
-		ObsidianRefText = { underline = true, fg = palette.magenta },
+		ObsidianBullet = { bold = bold, fg = palette.green },
+		ObsidianRefText = { underline = true, fg = palette.green },
 		ObsidianExtLinkIcon = { fg = palette.magenta },
-		ObsidianTag = { italic = italic, fg = palette.yellow },
+		ObsidianTag = { italic = italic, fg = palette.green },
 		ObsidianBlockID = { italic = italic, fg = palette.cyan_bright },
 		ObsidianHighlightText = { bg = palette.highlight },
 	}

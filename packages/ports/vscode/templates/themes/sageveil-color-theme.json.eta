@@ -30,8 +30,19 @@ const a = (hex, alpha) => hex + alpha;
   "name": "Sageveil",
   "type": "dark",
   "semanticHighlighting": true,
+  "semanticTokenColors": {
+    "variable.readonly": "<%= fg %>",
+    "property.readonly": "<%= fg %>"
+  },
   "colors": {
     "focusBorder": "<%= border %>",
+    "textLink.foreground": "<%= green %>",
+    "textLink.activeForeground": "<%= greenBr %>",
+    "textPreformat.foreground": "<%= greenBr %>",
+    "textBlockQuote.background": "<%= surface %>",
+    "textBlockQuote.border": "<%= border %>",
+    "textCodeBlock.background": "<%= surface %>",
+    "textSeparator.foreground": "<%= border %>",
     "foreground": "<%= fg %>",
     "descriptionForeground": "<%= muted %>",
     "errorForeground": "<%= red %>",
@@ -57,13 +68,19 @@ const a = (hex, alpha) => hex + alpha;
     "editorCursor.foreground": "<%= cursor %>",
     "editorBracketMatch.background": "<%= a(highlight, '80') %>",
     "editorBracketMatch.border": "<%= magenta %>",
+    "editorBracketHighlight.foreground1": "<%= muted %>",
+    "editorBracketHighlight.foreground2": "<%= green %>",
+    "editorBracketHighlight.foreground3": "<%= magenta %>",
+    "editorBracketHighlight.unexpectedBracket.foreground": "<%= red %>",
+    "editorLightBulb.foreground": "<%= yellow %>",
+    "editorLightBulbAutoFix.foreground": "<%= green %>",
     "editorLineNumber.foreground": "<%= dim %>",
     "editorLineNumber.activeForeground": "<%= fgBright %>",
-    "editorLink.activeForeground": "<%= cyan %>",
+    "editorLink.activeForeground": "<%= greenBr %>",
     "editorError.foreground": "<%= red %>",
     "editorWarning.foreground": "<%= yellow %>",
-    "editorInfo.foreground": "<%= blue %>",
-    "editorHint.foreground": "<%= cyan %>",
+    "editorInfo.foreground": "<%= cyan %>",
+    "editorHint.foreground": "<%= magenta %>",
     "editorGutter.background": "<%= bg %>",
     "editorGutter.modifiedBackground": "<%= yellow %>",
     "editorGutter.addedBackground": "<%= green %>",
@@ -72,7 +89,8 @@ const a = (hex, alpha) => hex + alpha;
     "editorOverviewRuler.border": "<%= border %>",
     "editorOverviewRuler.errorForeground": "<%= red %>",
     "editorOverviewRuler.warningForeground": "<%= yellow %>",
-    "editorOverviewRuler.infoForeground": "<%= blue %>",
+    "editorOverviewRuler.infoForeground": "<%= cyan %>",
+    "editorOverviewRuler.findMatchForeground": "<%= magenta %>",
     "editorOverviewRuler.modifiedForeground": "<%= yellow %>",
     "editorOverviewRuler.addedForeground": "<%= green %>",
     "editorOverviewRuler.deletedForeground": "<%= red %>",
@@ -163,12 +181,13 @@ const a = (hex, alpha) => hex + alpha;
     "input.placeholderForeground": "<%= muted %>",
     "inputOption.activeBackground": "<%= highlight %>",
     "inputOption.activeForeground": "<%= fgBright %>",
+    "inputOption.activeBorder": "<%= green %>",
     "inputValidation.errorBackground": "<%= bg %>",
     "inputValidation.errorBorder": "<%= red %>",
     "inputValidation.warningBackground": "<%= bg %>",
     "inputValidation.warningBorder": "<%= yellow %>",
     "inputValidation.infoBackground": "<%= bg %>",
-    "inputValidation.infoBorder": "<%= blue %>",
+    "inputValidation.infoBorder": "<%= cyan %>",
 
     "dropdown.background": "<%= surface %>",
     "dropdown.foreground": "<%= fg %>",
@@ -186,6 +205,10 @@ const a = (hex, alpha) => hex + alpha;
     "badge.foreground": "<%= fg %>",
 
     "progressBar.background": "<%= green %>",
+
+    "pickerGroup.foreground": "<%= green %>",
+    "pickerGroup.border": "<%= border %>",
+    "settings.modifiedItemIndicator": "<%= yellow %>",
 
     "scrollbar.shadow": "#00000000",
     "scrollbarSlider.background": "<%= a(border, '80') %>",
@@ -229,13 +252,17 @@ const a = (hex, alpha) => hex + alpha;
     "notifications.border": "<%= border %>",
     "notificationsErrorIcon.foreground": "<%= red %>",
     "notificationsWarningIcon.foreground": "<%= yellow %>",
-    "notificationsInfoIcon.foreground": "<%= blue %>",
+    "notificationsInfoIcon.foreground": "<%= cyan %>",
+    "notificationLink.foreground": "<%= green %>",
 
     "terminal.background": "<%= bg %>",
     "terminal.foreground": "<%= fg %>",
     "terminal.selectionBackground": "<%= highlight %>",
     "terminalCursor.background": "<%= it.extras.cursor_text %>",
     "terminalCursor.foreground": "<%= cursor %>",
+    "terminalCommandDecoration.defaultBackground": "<%= dim %>",
+    "terminalCommandDecoration.successBackground": "<%= green %>",
+    "terminalCommandDecoration.errorBackground": "<%= red %>",
     "terminal.ansiBlack": "<%= it.ansi.base.black %>",
     "terminal.ansiRed": "<%= red %>",
     "terminal.ansiGreen": "<%= green %>",
@@ -253,7 +280,10 @@ const a = (hex, alpha) => hex + alpha;
     "terminal.ansiBrightCyan": "<%= cyanBr %>",
     "terminal.ansiBrightWhite": "<%= fgBright %>",
 
+    "gitDecoration.addedResourceForeground": "<%= green %>",
     "gitDecoration.modifiedResourceForeground": "<%= yellow %>",
+    "gitDecoration.renamedResourceForeground": "<%= cyan %>",
+    "gitDecoration.submoduleResourceForeground": "<%= muted %>",
     "gitDecoration.deletedResourceForeground": "<%= red %>",
     "gitDecoration.untrackedResourceForeground": "<%= green %>",
     "gitDecoration.ignoredResourceForeground": "<%= dim %>",
@@ -268,8 +298,8 @@ const a = (hex, alpha) => hex + alpha;
 
     "merge.currentHeaderBackground": "<%= a(green, '40') %>",
     "merge.currentContentBackground": "<%= a(green, '20') %>",
-    "merge.incomingHeaderBackground": "<%= a(blue, '40') %>",
-    "merge.incomingContentBackground": "<%= a(blue, '20') %>",
+    "merge.incomingHeaderBackground": "<%= a(magenta, '40') %>",
+    "merge.incomingContentBackground": "<%= a(magenta, '20') %>",
 
     "minimap.findMatchHighlight": "<%= magenta %>",
     "minimap.selectionHighlight": "<%= highlight %>",
@@ -284,7 +314,7 @@ const a = (hex, alpha) => hex + alpha;
     "debugIcon.startForeground": "<%= green %>",
     "debugIcon.pauseForeground": "<%= yellow %>",
     "debugIcon.stopForeground": "<%= red %>",
-    "debugIcon.stepOverForeground": "<%= blue %>",
+    "debugIcon.stepOverForeground": "<%= fg %>",
     "debugIcon.continueForeground": "<%= green %>",
 
     "charts.foreground": "<%= fg %>",
@@ -294,43 +324,78 @@ const a = (hex, alpha) => hex + alpha;
     "charts.yellow": "<%= yellow %>",
     "charts.orange": "<%= it.ansi.bright.cyan %>",
     "charts.green": "<%= green %>",
-    "charts.purple": "<%= magenta %>"
+    "charts.purple": "<%= magenta %>",
+
+    "scmGraph.historyItemRefColor": "<%= green %>",
+    "scmGraph.historyItemRemoteRefColor": "<%= magenta %>",
+    "scmGraph.historyItemBaseRefColor": "<%= yellow %>",
+    "scmGraph.historyItemHoverAdditionsForeground": "<%= green %>",
+    "scmGraph.historyItemHoverDeletionsForeground": "<%= red %>",
+    "scmGraph.foreground1": "<%= green %>",
+    "scmGraph.foreground2": "<%= magenta %>",
+    "scmGraph.foreground3": "<%= yellow %>",
+    "scmGraph.foreground4": "<%= cyan %>",
+    "scmGraph.foreground5": "<%= red %>",
+
+    "symbolIcon.arrayForeground": "<%= fg %>",
+    "symbolIcon.booleanForeground": "<%= cyan %>",
+    "symbolIcon.classForeground": "<%= muted %>",
+    "symbolIcon.colorForeground": "<%= fg %>",
+    "symbolIcon.constantForeground": "<%= cyan %>",
+    "symbolIcon.constructorForeground": "<%= green %>",
+    "symbolIcon.enumeratorForeground": "<%= muted %>",
+    "symbolIcon.enumeratorMemberForeground": "<%= cyan %>",
+    "symbolIcon.eventForeground": "<%= magenta %>",
+    "symbolIcon.fieldForeground": "<%= fg %>",
+    "symbolIcon.fileForeground": "<%= fg %>",
+    "symbolIcon.folderForeground": "<%= green %>",
+    "symbolIcon.functionForeground": "<%= green %>",
+    "symbolIcon.interfaceForeground": "<%= muted %>",
+    "symbolIcon.keyForeground": "<%= fg %>",
+    "symbolIcon.keywordForeground": "<%= magenta %>",
+    "symbolIcon.methodForeground": "<%= green %>",
+    "symbolIcon.moduleForeground": "<%= muted %>",
+    "symbolIcon.namespaceForeground": "<%= muted %>",
+    "symbolIcon.nullForeground": "<%= cyan %>",
+    "symbolIcon.numberForeground": "<%= cyan %>",
+    "symbolIcon.objectForeground": "<%= fg %>",
+    "symbolIcon.operatorForeground": "<%= fg %>",
+    "symbolIcon.packageForeground": "<%= muted %>",
+    "symbolIcon.propertyForeground": "<%= fg %>",
+    "symbolIcon.referenceForeground": "<%= fg %>",
+    "symbolIcon.snippetForeground": "<%= fg %>",
+    "symbolIcon.stringForeground": "<%= yellow %>",
+    "symbolIcon.structForeground": "<%= muted %>",
+    "symbolIcon.textForeground": "<%= fg %>",
+    "symbolIcon.typeParameterForeground": "<%= muted %>",
+    "symbolIcon.unitForeground": "<%= cyan %>",
+    "symbolIcon.variableForeground": "<%= fg %>"
   },
   "tokenColors": [
     {
       "name": "Comment",
       "scope": ["comment", "punctuation.definition.comment"],
-      "settings": { "foreground": "<%= muted %>", "fontStyle": "italic" }
+      "settings": { "foreground": "<%= dim %>", "fontStyle": "italic" }
     },
     {
-      "name": "Variables",
-      "scope": ["variable", "string constant.other.placeholder"],
+      "name": "Variables, parameters, properties",
+      "scope": [
+        "variable",
+        "variable.parameter",
+        "variable.other.property",
+        "variable.other.object.property",
+        "support.variable.property",
+        "support.type.property-name",
+        "meta.object-literal.key",
+        "entity.name.tag.yaml",
+        "string constant.other.placeholder"
+      ],
       "settings": { "foreground": "<%= fg %>" }
     },
     {
-      "name": "Other keywords",
-      "scope": ["variable.other.object", "variable.other.readwrite"],
-      "settings": { "foreground": "<%= fg %>" }
-    },
-    {
-      "name": "Built-in / language variables",
-      "scope": ["variable.language", "variable.other.constant"],
-      "settings": { "foreground": "<%= red %>" }
-    },
-    {
-      "name": "Parameters",
-      "scope": ["variable.parameter"],
-      "settings": { "foreground": "<%= fgBright %>" }
-    },
-    {
-      "name": "Members",
-      "scope": ["variable.other.property", "variable.other.object.property", "support.variable.property"],
-      "settings": { "foreground": "<%= blue %>" }
-    },
-    {
-      "name": "Colors",
-      "scope": ["constant.other.color"],
-      "settings": { "foreground": "<%= cyanBr %>" }
+      "name": "Built-in variables",
+      "scope": ["variable.language"],
+      "settings": { "foreground": "<%= magenta %>", "fontStyle": "italic" }
     },
     {
       "name": "Invalid",
@@ -338,32 +403,32 @@ const a = (hex, alpha) => hex + alpha;
       "settings": { "foreground": "<%= red %>" }
     },
     {
-      "name": "Keyword, Storage",
-      "scope": ["keyword", "storage.type", "storage.modifier"],
+      "name": "Keywords and storage",
+      "scope": [
+        "keyword",
+        "keyword.control",
+        "keyword.operator.new",
+        "keyword.operator.expression",
+        "keyword.operator.word",
+        "keyword.operator.logical.python",
+        "storage.type",
+        "storage.modifier",
+        "entity.name.label"
+      ],
       "settings": { "foreground": "<%= magenta %>" }
     },
     {
-      "name": "Keyword Control",
-      "scope": ["keyword.control"],
-      "settings": { "foreground": "<%= magenta %>" }
+      "name": "Operators",
+      "scope": ["keyword.operator"],
+      "settings": { "foreground": "<%= fg %>" }
     },
     {
-      "name": "Keyword import",
-      "scope": ["keyword.control.import", "keyword.control.from", "keyword.other.import"],
-      "settings": { "foreground": "<%= blue %>" }
+      "name": "Punctuation",
+      "scope": ["punctuation", "meta.brace", "punctuation.definition.tag"],
+      "settings": { "foreground": "<%= muted %>" }
     },
     {
-      "name": "Operator, Misc",
-      "scope": ["keyword.operator", "constant.other.color", "punctuation"],
-      "settings": { "foreground": "<%= cyan %>" }
-    },
-    {
-      "name": "Tag",
-      "scope": ["entity.name.tag", "markup.heading"],
-      "settings": { "foreground": "<%= magenta %>" }
-    },
-    {
-      "name": "Function, Special Method",
+      "name": "Functions",
       "scope": [
         "entity.name.function",
         "meta.function-call",
@@ -374,96 +439,66 @@ const a = (hex, alpha) => hex + alpha;
       "settings": { "foreground": "<%= green %>" }
     },
     {
-      "name": "Block Level Variables",
-      "scope": ["meta.block variable.other"],
-      "settings": { "foreground": "<%= red %>" }
+      "name": "Types, classes, namespaces",
+      "scope": [
+        "entity.name.type",
+        "entity.name.class",
+        "entity.name.namespace",
+        "entity.name.module",
+        "entity.other.inherited-class",
+        "support.type",
+        "support.class",
+        "storage.type.class.jsdoc",
+        "support.other.namespace"
+      ],
+      "settings": { "foreground": "<%= muted %>" }
     },
     {
-      "name": "Other Variable, String Link",
-      "scope": ["support.other.variable", "string.other.link"],
-      "settings": { "foreground": "<%= fg %>" }
+      "name": "Strings",
+      "scope": ["string", "punctuation.definition.string"],
+      "settings": { "foreground": "<%= yellow %>" }
     },
     {
-      "name": "Number, Constant, Function Argument, Tag Attribute, Embedded",
+      "name": "Escapes, regular expressions, symbols, interpolation",
+      "scope": [
+        "constant.character.escape",
+        "string.regexp",
+        "constant.other.symbol",
+        "punctuation.definition.template-expression",
+        "punctuation.section.embedded"
+      ],
+      "settings": { "foreground": "<%= magentaBr %>" }
+    },
+    {
+      "name": "Numbers and constants",
       "scope": [
         "constant.numeric",
         "constant.language",
-        "support.constant",
         "constant.character",
-        "constant.escape",
-        "variable.parameter",
-        "keyword.other.unit",
-        "keyword.other"
-      ],
-      "settings": { "foreground": "<%= cyanBr %>" }
-    },
-    {
-      "name": "String, Symbols, Inherited Class, Markup Heading",
-      "scope": [
-        "string",
-        "constant.other.symbol",
-        "constant.other.key",
-        "entity.other.inherited-class",
-        "markup.inline.raw",
-        "meta.group.braces.curly constant.other.object.key.js string.unquoted.label.js"
-      ],
-      "settings": { "foreground": "<%= greenBr %>" }
-    },
-    {
-      "name": "Class, Support",
-      "scope": [
-        "entity.name",
-        "support.type",
-        "support.class",
-        "support.other.namespace.use.php",
-        "meta.use.php",
-        "support.other.namespace.php",
-        "markup.raw.inline",
-        "support.type.sys-types"
-      ],
-      "settings": { "foreground": "<%= yellow %>" }
-    },
-    {
-      "name": "Entity types",
-      "scope": ["support.type", "entity.name.type"],
-      "settings": { "foreground": "<%= yellow %>" }
-    },
-    {
-      "name": "CSS Class and Support",
-      "scope": [
-        "source.css support.type.property-name",
-        "source.sass support.type.property-name",
-        "source.scss support.type.property-name",
-        "source.less support.type.property-name",
-        "source.stylus support.type.property-name",
-        "source.postcss support.type.property-name"
+        "constant.other.color",
+        "support.constant",
+        "variable.other.constant",
+        "variable.other.enummember",
+        "keyword.other.unit"
       ],
       "settings": { "foreground": "<%= cyan %>" }
     },
     {
-      "name": "Sub-methods",
-      "scope": ["entity.name.module.js", "variable.import.parameter.js", "variable.other.class.js"],
-      "settings": { "foreground": "<%= red %>" }
+      "name": "Tags",
+      "scope": ["entity.name.tag"],
+      "settings": { "foreground": "<%= greenBr %>" }
     },
     {
-      "name": "Language methods",
-      "scope": ["variable.language"],
-      "settings": { "foreground": "<%= red %>", "fontStyle": "italic" }
-    },
-    {
-      "name": "HTML Attributes",
-      "scope": ["entity.other.attribute-name", "meta.tag.attributes"],
-      "settings": { "foreground": "<%= yellow %>", "fontStyle": "italic" }
-    },
-    {
-      "name": "CSS Classes",
-      "scope": ["entity.other.attribute-name.class"],
-      "settings": { "foreground": "<%= yellow %>" }
-    },
-    {
-      "name": "CSS ID's",
-      "scope": ["source.sass keyword.control"],
-      "settings": { "foreground": "<%= green %>" }
+      "name": "Attributes and decorators",
+      "scope": [
+        "entity.other.attribute-name",
+        "meta.decorator",
+        "punctuation.decorator",
+        "entity.name.function.decorator",
+        "entity.name.decorator",
+        "storage.type.annotation"
+      ],
+      "settings": { "foreground": "<%= magentaBr %>" }
     },
     {
       "name": "Inserted",
@@ -481,92 +516,64 @@ const a = (hex, alpha) => hex + alpha;
       "settings": { "foreground": "<%= yellow %>" }
     },
     {
-      "name": "Regular Expressions",
-      "scope": ["string.regexp"],
-      "settings": { "foreground": "<%= magentaBr %>" }
+      "name": "Markup - Heading",
+      "scope": ["markup.heading", "markup.heading entity.name"],
+      "settings": { "foreground": "<%= yellowBr %>", "fontStyle": "bold" }
     },
     {
-      "name": "Escape Characters",
-      "scope": ["constant.character.escape"],
-      "settings": { "foreground": "<%= magentaBr %>" }
+      "name": "Markdown - Heading 1",
+      "scope": ["heading.1.markdown", "heading.1.markdown entity.name.section.markdown"],
+      "settings": { "foreground": "<%= greenBr %>", "fontStyle": "bold" }
     },
     {
-      "name": "URL",
-      "scope": ["*url*", "*link*", "*uri*"],
-      "settings": { "fontStyle": "underline" }
+      "name": "Markdown - Heading 2",
+      "scope": ["heading.2.markdown", "heading.2.markdown entity.name.section.markdown"],
+      "settings": { "foreground": "<%= yellow %>", "fontStyle": "bold" }
     },
     {
-      "name": "Decorators",
-      "scope": [
-        "tag.decorator.js entity.name.tag.js",
-        "tag.decorator.js punctuation.definition.tag.js"
-      ],
-      "settings": { "foreground": "<%= yellow %>", "fontStyle": "italic" }
+      "name": "Markdown - Heading 3",
+      "scope": ["heading.3.markdown", "heading.3.markdown entity.name.section.markdown"],
+      "settings": { "foreground": "<%= green %>", "fontStyle": "bold" }
     },
     {
-      "name": "ES7 Bind Operator",
-      "scope": ["source.js constant.other.object.key.js string.unquoted.label.js"],
-      "settings": { "foreground": "<%= magenta %>" }
+      "name": "Markdown - Heading 4",
+      "scope": ["heading.4.markdown", "heading.4.markdown entity.name.section.markdown"],
+      "settings": { "foreground": "<%= cyan %>", "fontStyle": "bold" }
     },
     {
-      "name": "JSON Key - Level 0",
-      "scope": ["source.json meta.structure.dictionary.json support.type.property-name.json"],
-      "settings": { "foreground": "<%= magenta %>" }
+      "name": "Markdown - Heading 5",
+      "scope": ["heading.5.markdown", "heading.5.markdown entity.name.section.markdown"],
+      "settings": { "foreground": "<%= fg %>", "fontStyle": "bold" }
     },
     {
-      "name": "JSON Key - Level 1",
-      "scope": [
-        "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json support.type.property-name.json"
-      ],
-      "settings": { "foreground": "<%= yellow %>" }
-    },
-    {
-      "name": "JSON Key - Level 2",
-      "scope": [
-        "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json support.type.property-name.json"
-      ],
-      "settings": { "foreground": "<%= cyan %>" }
+      "name": "Markdown - Heading 6",
+      "scope": ["heading.6.markdown", "heading.6.markdown entity.name.section.markdown"],
+      "settings": { "foreground": "<%= muted %>", "fontStyle": "bold" }
     },
     {
       "name": "Markdown - Plain",
-      "scope": ["text.html.markdown", "punctuation.definition.list_item.markdown"],
+      "scope": ["text.html.markdown"],
       "settings": { "foreground": "<%= fg %>" }
     },
     {
-      "name": "Markdown - Markup Raw Inline",
-      "scope": ["text.html.markdown markup.inline.raw.markdown"],
-      "settings": { "foreground": "<%= greenBr %>" }
-    },
-    {
-      "name": "Markdown - Heading",
-      "scope": [
-        "markdown.heading",
-        "markup.heading | markup.heading entity.name",
-        "markup.heading.markdown punctuation.definition.heading.markdown"
-      ],
-      "settings": { "foreground": "<%= green %>", "fontStyle": "bold" }
+      "name": "Markup - List marker",
+      "scope": ["punctuation.definition.list.begin.markdown", "punctuation.definition.list_item.markdown"],
+      "settings": { "foreground": "<%= green %>" }
     },
     {
       "name": "Markup - Italic",
       "scope": ["markup.italic"],
-      "settings": { "foreground": "<%= magenta %>", "fontStyle": "italic" }
+      "settings": { "fontStyle": "italic" }
     },
     {
       "name": "Markup - Bold",
-      "scope": ["markup.bold", "markup.bold string"],
-      "settings": { "foreground": "<%= yellow %>", "fontStyle": "bold" }
+      "scope": ["markup.bold"],
+      "settings": { "fontStyle": "bold" }
     },
     {
-      "name": "Markup - Bold-Italic",
-      "scope": [
-        "markup.bold markup.italic",
-        "markup.italic markup.bold",
-        "markup.quote markup.bold",
-        "markup.bold markup.italic string",
-        "markup.italic markup.bold string",
-        "markup.quote markup.bold string"
-      ],
-      "settings": { "foreground": "<%= yellow %>", "fontStyle": "bold italic" }
+      "name": "Markup - Bold italic",
+      "scope": ["markup.bold markup.italic", "markup.italic markup.bold"],
+      "settings": { "fontStyle": "bold italic" }
     },
     {
       "name": "Markup - Quote",
@@ -574,14 +581,28 @@ const a = (hex, alpha) => hex + alpha;
       "settings": { "foreground": "<%= muted %>", "fontStyle": "italic" }
     },
     {
-      "name": "Markup - Link",
-      "scope": ["string.other.link", "markup.underline.link"],
-      "settings": { "foreground": "<%= cyan %>", "fontStyle": "underline" }
+      "name": "Markup - Link text",
+      "scope": [
+        "string.other.link",
+        "meta.link.inline.description",
+        "meta.link.reference.description"
+      ],
+      "settings": { "foreground": "<%= green %>" }
     },
     {
-      "name": "Markup - Raw Block",
-      "scope": ["markup.raw.block"],
+      "name": "Markup - Link URL",
+      "scope": ["markup.underline.link"],
+      "settings": { "foreground": "<%= dim %>", "fontStyle": "underline" }
+    },
+    {
+      "name": "Markup - Inline code",
+      "scope": ["markup.inline.raw", "markup.raw.inline", "text.html.markdown markup.inline.raw.markdown"],
       "settings": { "foreground": "<%= greenBr %>" }
+    },
+    {
+      "name": "Markup - Code block",
+      "scope": ["markup.raw.block", "markup.fenced_code.block.markdown"],
+      "settings": { "foreground": "<%= fg %>" }
     }
   ]
 }
