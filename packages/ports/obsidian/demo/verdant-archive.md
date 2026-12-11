@@ -21,11 +21,11 @@ Each entry records a small change in the landscape. Visit the [[Field Journal]] 
 - Compare each sample with earlier notes
 - File completed entries before the end of the day
 
-| Specimen | Location | Status |
-| --- | --- | --- |
-| Lichen | North wall | Cataloged |
-| Moss | River path | Pending |
-| Fern | Lower grove | Observed |
+| Specimen | Location    | Status    |
+| -------- | ----------- | --------- |
+| Lichen   | North wall  | Cataloged |
+| Moss     | River path  | Pending   |
+| Fern     | Lower grove | Observed  |
 
 ## Tasks
 
