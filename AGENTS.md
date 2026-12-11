@@ -59,6 +59,8 @@ Templates receive the full `sageveil` palette object:
 - `it.ansi.bright.<color>`: bright ANSI variants.
 - `it.extras.*`: extra UI colors.
 
+Pick tokens by role as listed in `docs/color-roles.md`.
+
 ### Build pipeline
 
 The `generate` target invokes `tools/scripts/build-port.mjs <projectRoot>`, which:
