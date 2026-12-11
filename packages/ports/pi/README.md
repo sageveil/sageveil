@@ -95,7 +95,7 @@ mkdir -p ~/.pi/agent/themes
 cp dist/ports/pi/themes/sageveil.json ~/.pi/agent/themes/sageveil.json
 ```
 
-Then select `sageveil` from `/settings`. Install `@sageveil/pi` to use its statusline; it requires the palette package.
+Then select `sageveil` from `/settings`. Install `@sageveil/pi` to use its statusline.
 
 To load the generated file without installing it, pass it on startup and then select `sageveil` from `/settings`:
 
