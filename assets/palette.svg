@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="988" height="424" viewBox="0 0 988 424" role="img" aria-labelledby="title">
+  <title id="title">The sageveil palette</title>
+  <rect x="0.5" y="0.5" width="987" height="423" rx="16" fill="#181D1A" stroke="#262E27"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">
+  <text x="368" y="40" font-size="12" fill="#7F8660">primary</text>
+  <text x="692" y="40" font-size="12" fill="#927D8F">secondary</text>
+  <text x="32" y="85" font-size="13" fill="#6F7B6F" text-anchor="start">base</text>
+  <rect x="104" y="52" width="96" height="56" rx="8" fill="#0F120F" stroke="#262E27"/>
+  <text x="152" y="130" font-size="14" fill="#A8AFA6">black</text>
+  <text x="152" y="148" font-size="12" fill="#8A928B">#0F120F</text>
+  <rect x="212" y="52" width="96" height="56" rx="8" fill="#A07868" stroke="#262E27"/>
+  <text x="260" y="130" font-size="14" fill="#A8AFA6">red</text>
+  <text x="260" y="148" font-size="12" fill="#8A928B">#A07868</text>
+  <rect x="320" y="52" width="96" height="56" rx="8" fill="#7F8660" stroke="#262E27"/>
+  <text x="368" y="130" font-size="14" fill="#A8AFA6">green</text>
+  <text x="368" y="148" font-size="12" fill="#8A928B">#7F8660</text>
+  <rect x="428" y="52" width="96" height="56" rx="8" fill="#A09360" stroke="#262E27"/>
+  <text x="476" y="130" font-size="14" fill="#A8AFA6">yellow</text>
+  <text x="476" y="148" font-size="12" fill="#8A928B">#A09360</text>
+  <rect x="536" y="52" width="96" height="56" rx="8" fill="#929087" stroke="#262E27"/>
+  <text x="584" y="130" font-size="14" fill="#A8AFA6">blue</text>
+  <text x="584" y="148" font-size="12" fill="#8A928B">#929087</text>
+  <rect x="644" y="52" width="96" height="56" rx="8" fill="#927D8F" stroke="#262E27"/>
+  <text x="692" y="130" font-size="14" fill="#A8AFA6">magenta</text>
+  <text x="692" y="148" font-size="12" fill="#8A928B">#927D8F</text>
+  <rect x="752" y="52" width="96" height="56" rx="8" fill="#9D8B73" stroke="#262E27"/>
+  <text x="800" y="130" font-size="14" fill="#A8AFA6">cyan</text>
+  <text x="800" y="148" font-size="12" fill="#8A928B">#9D8B73</text>
+  <rect x="860" y="52" width="96" height="56" rx="8" fill="#A8AFA6" stroke="#262E27"/>
+  <text x="908" y="130" font-size="14" fill="#A8AFA6">white</text>
+  <text x="908" y="148" font-size="12" fill="#8A928B">#A8AFA6</text>
+  <text x="32" y="207" font-size="13" fill="#6F7B6F" text-anchor="start">bright</text>
+  <rect x="104" y="174" width="96" height="56" rx="8" fill="#6F7B6F" stroke="#262E27"/>
+  <text x="152" y="252" font-size="14" fill="#A8AFA6">black</text>
+  <text x="152" y="270" font-size="12" fill="#8A928B">#6F7B6F</text>
+  <rect x="212" y="174" width="96" height="56" rx="8" fill="#B88E7B" stroke="#262E27"/>
+  <text x="260" y="252" font-size="14" fill="#A8AFA6">red</text>
+  <text x="260" y="270" font-size="12" fill="#8A928B">#B88E7B</text>
+  <rect x="320" y="174" width="96" height="56" rx="8" fill="#838A6B" stroke="#262E27"/>
+  <text x="368" y="252" font-size="14" fill="#A8AFA6">green</text>
+  <text x="368" y="270" font-size="12" fill="#8A928B">#838A6B</text>
+  <rect x="428" y="174" width="96" height="56" rx="8" fill="#BCAE76" stroke="#262E27"/>
+  <text x="476" y="252" font-size="14" fill="#A8AFA6">yellow</text>
+  <text x="476" y="270" font-size="12" fill="#8A928B">#BCAE76</text>
+  <rect x="536" y="174" width="96" height="56" rx="8" fill="#ADAAA0" stroke="#262E27"/>
+  <text x="584" y="252" font-size="14" fill="#A8AFA6">blue</text>
+  <text x="584" y="270" font-size="12" fill="#8A928B">#ADAAA0</text>
+  <rect x="644" y="174" width="96" height="56" rx="8" fill="#998498" stroke="#262E27"/>
+  <text x="692" y="252" font-size="14" fill="#A8AFA6">magenta</text>
+  <text x="692" y="270" font-size="12" fill="#8A928B">#998498</text>
+  <rect x="752" y="174" width="96" height="56" rx="8" fill="#B8A388" stroke="#262E27"/>
+  <text x="800" y="252" font-size="14" fill="#A8AFA6">cyan</text>
+  <text x="800" y="270" font-size="12" fill="#8A928B">#B8A388</text>
+  <rect x="860" y="174" width="96" height="56" rx="8" fill="#C3CDC0" stroke="#262E27"/>
+  <text x="908" y="252" font-size="14" fill="#A8AFA6">white</text>
+  <text x="908" y="270" font-size="12" fill="#8A928B">#C3CDC0</text>
+  <text x="32" y="329" font-size="13" fill="#6F7B6F" text-anchor="start">extras</text>
+  <rect x="104" y="296" width="96" height="56" rx="8" fill="#181D1A" stroke="#262E27"/>
+  <text x="152" y="374" font-size="14" fill="#A8AFA6">surface</text>
+  <text x="152" y="392" font-size="12" fill="#8A928B">#181D1A</text>
+  <rect x="212" y="296" width="96" height="56" rx="8" fill="#1D231F" stroke="#262E27"/>
+  <text x="260" y="374" font-size="14" fill="#A8AFA6">overlay</text>
+  <text x="260" y="392" font-size="12" fill="#8A928B">#1D231F</text>
+  <rect x="320" y="296" width="96" height="56" rx="8" fill="#262E27" stroke="#262E27"/>
+  <text x="368" y="374" font-size="14" fill="#A8AFA6">highlight</text>
+  <text x="368" y="392" font-size="12" fill="#8A928B">#262E27</text>
+  <rect x="428" y="296" width="96" height="56" rx="8" fill="#4E504C" stroke="#262E27"/>
+  <text x="476" y="374" font-size="14" fill="#A8AFA6">border</text>
+  <text x="476" y="392" font-size="12" fill="#8A928B">#4E504C</text>
+  <rect x="536" y="296" width="96" height="56" rx="8" fill="#8A928B" stroke="#262E27"/>
+  <text x="584" y="374" font-size="14" fill="#A8AFA6">muted</text>
+  <text x="584" y="392" font-size="12" fill="#8A928B">#8A928B</text>
+  <rect x="644" y="296" width="96" height="56" rx="8" fill="#6F7B6F" stroke="#262E27"/>
+  <text x="692" y="374" font-size="14" fill="#A8AFA6">dim</text>
+  <text x="692" y="392" font-size="12" fill="#8A928B">#6F7B6F</text>
+  </g>
+</svg>

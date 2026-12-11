@@ -27,6 +27,10 @@ generate-all:
 generate port:
   pnpm nx run {{port}}:generate
 
+# Regenerate the README badges, palette card and port list.
+readme:
+  pnpm exec tsx tools/scripts/update-readme.mjs
+
 # Clean generated artifacts for all port projects.
 clean-all:
   pnpm nx run-many -t clean 

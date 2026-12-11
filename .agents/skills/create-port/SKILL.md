@@ -40,7 +40,7 @@ pnpm nx g @sageveil/nx:port --name <port> --displayName <display-name>
 
 6. Add `packages/ports/<port>/CHANGELOG.md` with an initial `0.1.0` entry.
 
-7. Update the root `README.md` port count/list.
+7. Run `just readme` to add the port to the root `README.md` list and count.
 
 8. Generate and validate:
 
