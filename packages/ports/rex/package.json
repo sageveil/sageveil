@@ -1,0 +1,26 @@
+{
+  "name": "@sageveil/rex",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@sageveil/palette": "workspace:*"
+  },
+  "nx": {
+    "targets": {
+      "generate": {
+        "outputs": [
+          "{workspaceRoot}/dist/ports/rex"
+        ]
+      },
+      "clean": {}
+    }
+  },
+  "sageveil": {
+    "displayName": "Rex",
+    "description": "Sageveil tones for the Rex terminal and multiplexer.",
+    "tags": [
+      "terminal"
+    ]
+  }
+}
