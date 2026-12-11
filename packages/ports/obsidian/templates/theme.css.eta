@@ -40,7 +40,7 @@
   --background-secondary: var(--sv-surface);
   --background-secondary-alt: var(--sv-surface);
   --background-modifier-cover: rgba(16, 20, 17, 0.8);
-  --background-modifier-border: var(--sv-bright-black);
+  --background-modifier-border: var(--sv-highlight);
   --background-modifier-border-hover: var(--sv-border);
   --background-modifier-border-focus: var(--sv-green);
   --background-modifier-form-field: var(--sv-black);

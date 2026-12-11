@@ -54,7 +54,7 @@ cyan = "<%= it.ansi.base.cyan %>"
 white = "<%= it.ansi.base.white %>"
 
 [colors.bright]
-black = "<%= it.extras.dim %>"
+black = "<%= it.ansi.bright.black %>"
 red = "<%= it.ansi.bright.red %>"
 green = "<%= it.ansi.bright.green %>"
 yellow = "<%= it.ansi.bright.yellow %>"
