@@ -4,4 +4,5 @@ module.exports = {
   'packages/ports/nvim/templates/**/*.lua': ['stylua'],
   '{packages,tools}/**/*.{js,ts,jsx,tsx}': ['oxlint --fix', 'oxfmt --write'],
   '{packages,tools}/**/*.json': ['oxfmt --write'],
+  '*.md': ['oxfmt --write'],
 };
