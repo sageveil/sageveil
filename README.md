@@ -23,10 +23,10 @@ One source of truth. Every port grows from these colors.
 | -------------------------------------------------------- | --------- | -------------------------------------------------------- | --------- |
 | ![](https://placehold.co/14/0F120F/0F120F.png) `black`   | `#0F120F` | ![](https://placehold.co/14/262F26/262F26.png) `black`   | `#262F26` |
 | ![](https://placehold.co/14/A07868/A07868.png) `red`     | `#A07868` | ![](https://placehold.co/14/B88E7B/B88E7B.png) `red`     | `#B88E7B` |
-| ![](https://placehold.co/14/90976B/90976B.png) `green`   | `#90976B` | ![](https://placehold.co/14/979F79/979F79.png) `green`   | `#979F79` |
+| ![](https://placehold.co/14/7F8660/7F8660.png) `green`   | `#7F8660` | ![](https://placehold.co/14/838A6B/838A6B.png) `green`   | `#838A6B` |
 | ![](https://placehold.co/14/A09360/A09360.png) `yellow`  | `#A09360` | ![](https://placehold.co/14/BCAE76/BCAE76.png) `yellow`  | `#BCAE76` |
-| ![](https://placehold.co/14/929487/929487.png) `blue`    | `#929487` | ![](https://placehold.co/14/ADB0A0/ADB0A0.png) `blue`    | `#ADB0A0` |
-| ![](https://placehold.co/14/8C7B8F/8C7B8F.png) `magenta` | `#8C7B8F` | ![](https://placehold.co/14/97789C/97789C.png) `magenta` | `#97789C` |
+| ![](https://placehold.co/14/929087/929087.png) `blue`    | `#929087` | ![](https://placehold.co/14/ADAAA0/ADAAA0.png) `blue`    | `#ADAAA0` |
+| ![](https://placehold.co/14/907E87/907E87.png) `magenta` | `#907E87` | ![](https://placehold.co/14/99858F/99858F.png) `magenta` | `#99858F` |
 | ![](https://placehold.co/14/9D8B73/9D8B73.png) `cyan`    | `#9D8B73` | ![](https://placehold.co/14/B8A388/B8A388.png) `cyan`    | `#B8A388` |
 | ![](https://placehold.co/14/A8AFA6/A8AFA6.png) `white`   | `#A8AFA6` | ![](https://placehold.co/14/C3CDC0/C3CDC0.png) `white`   | `#C3CDC0` |
 
