@@ -11,7 +11,7 @@ sageveil is a minimalist low-contrast, green-tinted colorscheme organized as an 
 - `packages/ports/<port>`: port-specific templates and assets (for example `nvim`, `tmux`).
 - `packages/nx`: custom Nx generator (`@sageveil/nx:port`) for new port packages.
 - `packages/site`: React + Tailwind showcase site.
-- `assets`: repo images and preview assets.
+- `assets`: repo images and the README preview. `just screenshot` opens the preview's layout in a new Rex tab (`assets/screenshot.sh`).
 - `dist/ports/<port>`: generated artifacts from `generate` targets; not committed.
 
 ## Build, Test, and Development Commands

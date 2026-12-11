@@ -201,6 +201,7 @@ Available recipes:
     new-port name *args='' # Create a new port package.
     projects               # Show available Nx projects.
     readme                 # Regenerate the README badges, palette card and port list.
+    screenshot             # Open the README preview layout in a new Rex tab.
     site-build             # Build the site.
     site-dev               # Start the site dev server.
     site-generate-ports    # Generate the site port manifest.
