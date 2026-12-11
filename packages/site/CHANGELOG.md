@@ -1,3 +1,13 @@
+## 0.2.6 (2026-12-11)
+
+### 🌿 New Growth
+
+- **palette:** refresh colors and simplify status lines ([0801e9f](https://github.com/sageveil/sageveil/commit/0801e9f))
+
+### 🧱 Updated Dependencies
+
+- Updated @sageveil/palette to 0.2.5
+
 ## 0.2.5 (2026-09-22)
 
 ### 🧱 Updated Dependencies

@@ -1,3 +1,14 @@
+## 0.2.5 (2026-12-11)
+
+### 🪴 Repairs
+
+- apply one color role map across ports ([a083479](https://github.com/sageveil/sageveil/commit/a083479))
+- correct port contrast and remove palette tests ([9e83150](https://github.com/sageveil/sageveil/commit/9e83150))
+
+### 🧱 Updated Dependencies
+
+- Updated @sageveil/palette to 0.2.5
+
 ## 0.2.4 (2026-09-22)
 
 ### 🧱 Updated Dependencies

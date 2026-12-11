@@ -1,3 +1,13 @@
+## 0.2.4 (2026-12-11)
+
+### 🪴 Repairs
+
+- **terminal-app:** generate profile colors from the palette ([7357bc2](https://github.com/sageveil/sageveil/commit/7357bc2))
+
+### 🧱 Updated Dependencies
+
+- Updated @sageveil/palette to 0.2.5
+
 ## 0.2.3 (2026-09-22)
 
 ### 🧱 Updated Dependencies

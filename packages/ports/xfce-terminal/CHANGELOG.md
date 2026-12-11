@@ -1,3 +1,13 @@
+## 0.2.4 (2026-12-11)
+
+### 🪴 Repairs
+
+- apply one color role map across ports ([a083479](https://github.com/sageveil/sageveil/commit/a083479))
+
+### 🧱 Updated Dependencies
+
+- Updated @sageveil/palette to 0.2.5
+
 ## 0.2.3 (2026-09-22)
 
 ### 🧱 Updated Dependencies

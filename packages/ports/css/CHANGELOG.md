@@ -1,3 +1,13 @@
+## 0.1.9 (2026-12-11)
+
+### 📚 Knowledge
+
+- match readme palette values to the palette ([e6f9139](https://github.com/sageveil/sageveil/commit/e6f9139))
+
+### 🧱 Updated Dependencies
+
+- Updated @sageveil/palette to 0.2.5
+
 ## 0.1.8 (2026-09-22)
 
 ### 🪴 Repairs

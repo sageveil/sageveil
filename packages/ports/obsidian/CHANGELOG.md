@@ -1,3 +1,22 @@
+## 0.2.8 (2026-12-11)
+
+### 🌿 New Growth
+
+- **palette:** make bright black readable and shift magenta to purple ([fc91187](https://github.com/sageveil/sageveil/commit/fc91187))
+
+### 🪴 Repairs
+
+- apply one color role map across ports ([a083479](https://github.com/sageveil/sageveil/commit/a083479))
+- align heading and status line colors across ports ([765630b](https://github.com/sageveil/sageveil/commit/765630b))
+
+### 📚 Knowledge
+
+- remove port screenshots ([805ffcc](https://github.com/sageveil/sageveil/commit/805ffcc))
+
+### 🧱 Updated Dependencies
+
+- Updated @sageveil/palette to 0.2.5
+
 ## 0.2.7 (2026-09-22)
 
 ### 🪴 Repairs

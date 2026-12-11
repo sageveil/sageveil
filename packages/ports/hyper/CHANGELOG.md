@@ -1,3 +1,9 @@
+## 0.2.4 (2026-12-11)
+
+### 🧱 Updated Dependencies
+
+- Updated @sageveil/palette to 0.2.5
+
 ## 0.2.3 (2026-09-22)
 
 ### 🧱 Updated Dependencies

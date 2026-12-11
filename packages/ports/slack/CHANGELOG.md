@@ -1,3 +1,17 @@
+## 0.2.5 (2026-12-11)
+
+### 🌿 New Growth
+
+- **palette:** make bright black readable and shift magenta to purple ([fc91187](https://github.com/sageveil/sageveil/commit/fc91187))
+
+### 🪴 Repairs
+
+- apply one color role map across ports ([a083479](https://github.com/sageveil/sageveil/commit/a083479))
+
+### 🧱 Updated Dependencies
+
+- Updated @sageveil/palette to 0.2.5
+
 ## 0.2.4 (2026-09-22)
 
 ### 🧱 Updated Dependencies
