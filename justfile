@@ -31,6 +31,10 @@ generate port:
 readme:
   pnpm exec tsx tools/scripts/update-readme.mjs
 
+# Open the README preview layout in a new Rex tab.
+screenshot:
+  sh assets/screenshot.sh
+
 # Clean generated artifacts for all port projects.
 clean-all:
   pnpm nx run-many -t clean 
