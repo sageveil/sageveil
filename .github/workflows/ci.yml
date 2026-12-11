@@ -26,6 +26,8 @@ jobs:
           node-version-file: package.json
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+      - name: Check generated README content
+        run: pnpm exec tsx tools/scripts/update-readme.mjs --check
       - name: Run affected targets
         if: ${{ !github.ref_protected }}
         run: pnpm exec nx affected -t lint typecheck test build --base=origin/main

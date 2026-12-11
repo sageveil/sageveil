@@ -25,6 +25,7 @@ Run commands from the repo root.
 - `pnpm nx run <project>:lint`: Oxlint checks for code-bearing projects.
 - `pnpm nx run <project>:typecheck`: TypeScript typecheck for a project.
 - `pnpm nx g @sageveil/nx:port --name <port>`: generate a new port.
+- `just readme`: regenerate the README badges, palette card and port list. CI fails when they are out of date.
 - `pnpm nx run-many -t test` / `pnpm nx run-many -t lint`: run targets across projects.
 - See `docs/npm-publishing.md` when making a port publishable to npm.
 

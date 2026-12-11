@@ -3,11 +3,13 @@
     <h2 align="center">sageveil</h2>
 </p>
 
+<!-- badges:start -->
 <p align="center">
-    <a href="https://github.com/sageveil/sageveil/actions/workflows/gh-pages.yml">
-        <img src="https://github.com/sageveil/sageveil/actions/workflows/gh-pages.yml/badge.svg" alt="Deploy site" />
-    </a>
+  <a href="https://sageveil.github.io/sageveil/"><img src="https://img.shields.io/badge/live_preview-sageveil.github.io-7F8660?style=flat-square&amp;labelColor=181D1A" alt="Live preview" /></a>
+  <a href="#-ports"><img src="https://img.shields.io/badge/ports-29-927D8F?style=flat-square&amp;labelColor=181D1A" alt="29 ports" /></a>
+  <a href="https://www.npmjs.com/package/@sageveil/palette"><img src="https://img.shields.io/npm/v/%40sageveil%2Fpalette?style=flat-square&amp;label=palette&amp;labelColor=181D1A&amp;color=8A928B" alt="@sageveil/palette on npm" /></a>
 </p>
+<!-- badges:end -->
 
 <p align="center"><b>A minimalist, low-contrast, green-tinted colorscheme.</b><br/>Easy on the eyes. Quiet by design. Grown from one palette, ported everywhere. 🌱</p>
 
@@ -19,24 +21,55 @@
 
 One source of truth. Every port grows from these colors.
 
-|                                                          | Base      |                                                          | Bright    |
-| -------------------------------------------------------- | --------- | -------------------------------------------------------- | --------- |
-| ![](https://placehold.co/14/0F120F/0F120F.png) `black`   | `#0F120F` | ![](https://placehold.co/14/6F7B6F/6F7B6F.png) `black`   | `#6F7B6F` |
-| ![](https://placehold.co/14/A07868/A07868.png) `red`     | `#A07868` | ![](https://placehold.co/14/B88E7B/B88E7B.png) `red`     | `#B88E7B` |
-| ![](https://placehold.co/14/7F8660/7F8660.png) `green`   | `#7F8660` | ![](https://placehold.co/14/838A6B/838A6B.png) `green`   | `#838A6B` |
-| ![](https://placehold.co/14/A09360/A09360.png) `yellow`  | `#A09360` | ![](https://placehold.co/14/BCAE76/BCAE76.png) `yellow`  | `#BCAE76` |
-| ![](https://placehold.co/14/929087/929087.png) `blue`    | `#929087` | ![](https://placehold.co/14/ADAAA0/ADAAA0.png) `blue`    | `#ADAAA0` |
-| ![](https://placehold.co/14/927D8F/927D8F.png) `magenta` | `#927D8F` | ![](https://placehold.co/14/998498/998498.png) `magenta` | `#998498` |
-| ![](https://placehold.co/14/9D8B73/9D8B73.png) `cyan`    | `#9D8B73` | ![](https://placehold.co/14/B8A388/B8A388.png) `cyan`    | `#B8A388` |
-| ![](https://placehold.co/14/A8AFA6/A8AFA6.png) `white`   | `#A8AFA6` | ![](https://placehold.co/14/C3CDC0/C3CDC0.png) `white`   | `#C3CDC0` |
+<!-- palette:start -->
+<p align="center">
+  <img src="assets/palette.svg" alt="The sageveil palette: base, bright and extra colors with their hex values" width="90%" />
+</p>
+
+<details>
+<summary>Hex values</summary>
+
+| Color   | Base      | Bright    |
+| ------- | --------- | --------- |
+| black   | `#0F120F` | `#6F7B6F` |
+| red     | `#A07868` | `#B88E7B` |
+| green   | `#7F8660` | `#838A6B` |
+| yellow  | `#A09360` | `#BCAE76` |
+| blue    | `#929087` | `#ADAAA0` |
+| magenta | `#927D8F` | `#998498` |
+| cyan    | `#9D8B73` | `#B8A388` |
+| white   | `#A8AFA6` | `#C3CDC0` |
+
+| Extra     | Value     |
+| --------- | --------- |
+| surface   | `#181D1A` |
+| overlay   | `#1D231F` |
+| highlight | `#262E27` |
+| border    | `#4E504C` |
+| muted     | `#8A928B` |
+| dim       | `#6F7B6F` |
+
+</details>
+<!-- palette:end -->
+
+Green leads, magenta follows, and even blue is gray. [Color roles](docs/color-roles.md) shows what each color does in a port.
 
 ## 🌿 Ports
 
-Sageveil already grows in **29** places:
+<!-- ports:start -->
 
-`alacritty` · `css` · `foot` · `fzf` · `ghostty` · `glamour` · `gnome-terminal` · `helix` · `hyper` · `ish` · `iterm2` · `k9s` · `kitty` · `konsole` · `nvim` · `obsidian` · `opencode` · `pi` · `qterminal` · `rex` · `slack` · `starship` · `terminal-app` · `text-mate` · `tmux` · `vscode` · `wezterm` · `xfce-terminal` · `zed`
+Sageveil already grows in **29** places, each with a ready-to-use repository:
 
-Don't see your tool? [Grow a new one](#create-a-new-port). 🪴
+<table>
+  <tr><td><b>Terminals</b></td><td><a href="https://github.com/sageveil/alacritty">Alacritty</a> · <a href="https://github.com/sageveil/foot">foot</a> · <a href="https://github.com/sageveil/ghostty">Ghostty</a> · <a href="https://github.com/sageveil/gnome-terminal">GNOME Terminal</a> · <a href="https://github.com/sageveil/hyper">Hyper</a> · <a href="https://github.com/sageveil/ish">iSH</a> · <a href="https://github.com/sageveil/iterm2">iTerm2</a> · <a href="https://github.com/sageveil/kitty">Kitty</a> · <a href="https://github.com/sageveil/konsole">Konsole</a> · <a href="https://github.com/sageveil/qterminal">QTerminal</a> · <a href="https://github.com/sageveil/rex">Rex</a> · <a href="https://github.com/sageveil/terminal-app">Terminal.app</a> · <a href="https://github.com/sageveil/tmux">tmux</a> · <a href="https://github.com/sageveil/wezterm">WezTerm</a> · <a href="https://github.com/sageveil/xfce-terminal">XFCE Terminal</a></td></tr>
+  <tr><td><b>Editors</b></td><td><a href="https://github.com/sageveil/helix">Helix</a> · <a href="https://github.com/sageveil/nvim">Neovim</a> · <a href="https://github.com/sageveil/text-mate">TextMate</a> · <a href="https://github.com/sageveil/vscode">Visual Studio Code</a> · <a href="https://github.com/sageveil/zed">Zed</a></td></tr>
+  <tr><td><b>CLI tools</b></td><td><a href="https://github.com/sageveil/fzf">fzf</a> · <a href="https://github.com/sageveil/glamour">Glamour</a> · <a href="https://github.com/sageveil/k9s">K9s</a> · <a href="https://github.com/sageveil/opencode">OpenCode</a> · <a href="https://github.com/sageveil/pi">Pi Coding Agent</a> · <a href="https://github.com/sageveil/starship">starship</a></td></tr>
+  <tr><td><b>Apps</b></td><td><a href="https://github.com/sageveil/obsidian">Obsidian</a> · <a href="https://github.com/sageveil/slack">Slack</a></td></tr>
+  <tr><td><b>Web</b></td><td><a href="https://github.com/sageveil/css">CSS</a></td></tr>
+</table>
+<!-- ports:end -->
+
+Don't see your tool? [Grow a new one](#-create-a-new-port). 🪴
 
 ## 🏡 How it's grown
 
@@ -112,7 +145,7 @@ What the generator does:
 - adds `sageveil` metadata in the port `package.json`
 - runs `pnpm install` after generation (unless skipped)
 
-Templates pick palette colors by role; see [Color roles](docs/color-roles.md).
+Templates pick palette colors by role; see [Color roles](docs/color-roles.md). Run `just readme` afterwards to list the new port in this README.
 
 Optional metadata and template customization:
 
@@ -167,12 +200,13 @@ Available recipes:
     lint-all               # Run lint for all projects.
     new-port name *args='' # Create a new port package.
     projects               # Show available Nx projects.
+    readme                 # Regenerate the README badges, palette card and port list.
     site-build             # Build the site.
     site-dev               # Start the site dev server.
     site-generate-ports    # Generate the site port manifest.
     site-preview           # Preview the site production build.
     test project           # Run tests for a single project.
-    test-all               # Run all tests.
+    test-all               # Run all tests. [alias: t]
     typecheck project      # Run typecheck for a single project.
 ```
 
