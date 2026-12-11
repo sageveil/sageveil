@@ -39,6 +39,9 @@ permissions:
 concurrency:
   group: release-main
   cancel-in-progress: false
+env:
+  # pnpm install runs husky; keep git hooks out of the release commit and push.
+  HUSKY: 0
 jobs:
   version:
     runs-on: ubuntu-latest

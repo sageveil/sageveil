@@ -3,7 +3,9 @@
   "version": "0.7.19",
   "private": true,
   "license": "MIT",
-  "scripts": {},
+  "scripts": {
+    "prepare": "husky"
+  },
   "dependencies": {
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
