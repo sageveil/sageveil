@@ -11,8 +11,6 @@
 
 sageveil’s tmux port renders a calm status line with the same soft glyph-forward vibe as the Starship port. It ships as a standalone tmux script, so you can source it from any existing `tmux.conf` without bringing in extra plugins.
 
-![Sageveil tmux status line](https://raw.githubusercontent.com/sageveil/sageveil/refs/heads/main/packages/ports/tmux/assets/tmux.png)
-
 ## Get the status line
 
 ### Prebuilt releases

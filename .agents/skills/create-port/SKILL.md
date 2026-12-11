@@ -13,7 +13,6 @@ Create the smallest useful port. No speculative options.
    - target app/tool name
    - generated file name/extension
    - install/apply instructions
-   - whether to add a screenshot after the port is rendered
 
 2. Scaffold the port from repo root:
 
@@ -37,8 +36,7 @@ pnpm nx g @sageveil/nx:port --name <port> --displayName <display-name>
    - prebuilt release URL: `https://github.com/sageveil/<port>`
    - build command: `pnpm nx run <port>:generate`
    - apply/install instructions
-   - if the user provides a screenshot after previewing the generated port: put it in `packages/ports/<port>/assets/` and link to the raw monorepo URL:
-     `https://raw.githubusercontent.com/sageveil/sageveil/refs/heads/main/packages/ports/<port>/assets/<image>`
+   - no screenshot: only the root `README.md` preview is kept up to date
 
 6. Add `packages/ports/<port>/CHANGELOG.md` with an initial `0.1.0` entry.
 

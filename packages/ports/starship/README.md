@@ -11,8 +11,6 @@
 
 sageveil’s Starship port provides a calm, minimal prompt configuration with a green-tinted palette.
 
-![Sageveil Starship prompt](https://raw.githubusercontent.com/sageveil/sageveil/refs/heads/main/packages/ports/starship/assets/starship.png)
-
 ## Get the theme
 
 ### Prebuilt releases
