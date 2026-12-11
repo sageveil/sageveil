@@ -112,6 +112,8 @@ What the generator does:
 - adds `sageveil` metadata in the port `package.json`
 - runs `pnpm install` after generation (unless skipped)
 
+Templates pick palette colors by role; see [Color roles](docs/color-roles.md).
+
 Optional metadata and template customization:
 
 ```bash

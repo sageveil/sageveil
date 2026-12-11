@@ -24,6 +24,7 @@ pnpm nx g @sageveil/nx:port --name <port> --displayName <display-name>
 3. Replace the generated placeholder template in `packages/ports/<port>/templates/` with the real template.
    - Use `sageveil.<ext>.eta` when palette values are injected.
    - Use palette context: `it.ansi.base.*`, `it.ansi.bright.*`, `it.extras.*`.
+   - Pick colors by role from `docs/color-roles.md`.
    - Keep it fixed/minimal unless the user asks for knobs.
 
 4. Update `packages/ports/<port>/package.json`:
