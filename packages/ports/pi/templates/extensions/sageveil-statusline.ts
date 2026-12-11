@@ -233,8 +233,7 @@ export default function (pi: ExtensionAPI) {
           gitStatus.deleted && theme.fg('error', `✘${gitStatus.deleted}`),
           gitStatus.staged && theme.fg('success', `+${gitStatus.staged}`),
           gitStatus.ahead && theme.fg('syntaxOperator', `⇡${gitStatus.ahead}`),
-          gitStatus.behind &&
-            theme.fg('syntaxKeyword', `⇣${gitStatus.behind}`),
+          gitStatus.behind && theme.fg('syntaxKeyword', `⇣${gitStatus.behind}`),
         ]
           .filter(Boolean)
           .join(' ');
