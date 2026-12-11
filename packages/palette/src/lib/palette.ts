@@ -16,7 +16,7 @@ export const sageveil = {
     border: '#4E504C',
 
     muted: '#8A928B',
-    dim: '#6F7B6F',
+    dim: bright.black,
 
     cursor: base.white,
     cursor_text: base.black,

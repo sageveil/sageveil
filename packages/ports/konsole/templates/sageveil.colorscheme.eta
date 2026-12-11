@@ -3,7 +3,7 @@
 Color=<%= rgb(it.ansi.base.black) %>
 
 [BackgroundIntense]
-Color=<%= rgb(it.ansi.bright.black) %>
+Color=<%= rgb(it.extras.highlight) %>
 
 [Foreground]
 Color=<%= rgb(it.ansi.base.white) %>
