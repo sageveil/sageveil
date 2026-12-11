@@ -11,7 +11,7 @@ return function(opts)
 		RenderMarkdownH2 = { fg = palette.yellow, bold = bold },
 		RenderMarkdownH3 = { fg = palette.green, bold = bold },
 		RenderMarkdownH4 = { fg = palette.cyan, bold = bold },
-		RenderMarkdownH5 = { fg = palette.blue, bold = bold },
+		RenderMarkdownH5 = { fg = palette.white, bold = bold },
 		RenderMarkdownH6 = { fg = palette.muted, bold = bold },
 
 		-- Heading background lines (blended into black)
@@ -19,7 +19,7 @@ return function(opts)
 		RenderMarkdownH2Bg = { bg = palette.yellow, blend = 30 },
 		RenderMarkdownH3Bg = { bg = palette.green, blend = 30 },
 		RenderMarkdownH4Bg = { bg = palette.cyan, blend = 30 },
-		RenderMarkdownH5Bg = { bg = palette.blue, blend = 30 },
+		RenderMarkdownH5Bg = { bg = palette.white, blend = 30 },
 		RenderMarkdownH6Bg = { bg = palette.muted, blend = 30 },
 
 		-- Code blocks
@@ -27,7 +27,7 @@ return function(opts)
 		RenderMarkdownCodeInfo = { fg = palette.muted, italic = italic },
 
 		-- Quotes
-		RenderMarkdownQuote = { fg = palette.dim, italic = italic },
+		RenderMarkdownQuote = { fg = palette.muted, italic = italic },
 
 		-- Lists
 		RenderMarkdownBullet = { fg = palette.green },
@@ -41,7 +41,7 @@ return function(opts)
 		RenderMarkdownTableHead = { fg = palette.green_bright, bold = bold },
 
 		-- Links
-		RenderMarkdownLink = { fg = palette.magenta },
-		RenderMarkdownLinkTitle = { fg = palette.magenta_bright, underline = true },
+		RenderMarkdownLink = { fg = palette.green },
+		RenderMarkdownLinkTitle = { fg = palette.green, underline = true },
 	}
 end

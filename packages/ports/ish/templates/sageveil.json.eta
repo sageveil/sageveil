@@ -19,7 +19,7 @@
       "<%= it.ansi.bright.cyan %>",
       "<%= it.ansi.bright.white %>"
     ],
-    "foregroundColor": "<%= it.ansi.bright.white %>"
+    "foregroundColor": "<%= it.ansi.base.white %>"
   },
   "light": {
     "backgroundColor": "<%= it.ansi.bright.white %>",

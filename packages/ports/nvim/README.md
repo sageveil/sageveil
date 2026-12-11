@@ -47,7 +47,7 @@ return {
           bold = true, -- default
         },
         overrides = {
-          Comment = { fg = "blue" }, -- example override for Comment highlight group
+          Comment = { fg = "muted" }, -- example override for Comment highlight group
         },
       }
       vim.cmd.colorscheme "sageveil"

@@ -99,7 +99,7 @@ format = "($all_status( $ahead_behind) )"
 style = "fg:yellow"
 up_to_date = ""
 untracked = "[?${count}](fg:dim)"
-stashed = "[\\$${count}](fg:blue)"
+stashed = "[\\$${count}](fg:muted)"
 modified = "[!${count}](fg:yellow)"
 renamed = "[»${count}](fg:cyan)"
 deleted = "[✘${count}](fg:red)"
@@ -111,11 +111,11 @@ behind = "[⇣${count}](fg:magenta)"
 [nix_shell]
 format = "[ $symbol$name]($style)"
 heuristic = true
-style = "fg:blue"
+style = "fg:muted"
 symbol = " "
 
 [zig]
-style = "fg:blue"
+style = "fg:muted"
 format = "[ $symbol$version]($style)"
 disabled = false
 symbol = " "
@@ -123,85 +123,85 @@ symbol = " "
 # Languages
 
 [c]
-style = "fg:blue"
+style = "fg:muted"
 format = "[ $symbol$version]($style)"
 disabled = false
 symbol = " "
 
 [elixir]
-style = "fg:blue"
+style = "fg:muted"
 format = "[ $symbol$version]($style)"
 disabled = false
 symbol = " "
 
 [elm]
-style = "fg:blue"
+style = "fg:muted"
 format = "[ $symbol$version]($style)"
 disabled = false
 symbol = " "
 
 [golang]
-style = "fg:blue"
+style = "fg:muted"
 format = "[ $symbol$version]($style)"
 disabled = false
 symbol = " "
 
 [haskell]
-style = "fg:blue"
+style = "fg:muted"
 format = "[ $symbol$version]($style)"
 disabled = false
 symbol = " "
 
 [java]
-style = "fg:blue"
+style = "fg:muted"
 format = "[ $symbol$version]($style)"
 disabled = false
 symbol = " "
 
 [julia]
-style = "fg:blue"
+style = "fg:muted"
 format = "[ $symbol$version]($style)"
 disabled = false
 symbol = " "
 
 [lua]
-style = "fg:blue"
+style = "fg:muted"
 format = "[ $symbol$version]($style)"
 disabled = false
 symbol = " "
 
 [nodejs]
-style = "fg:blue"
+style = "fg:muted"
 format = "[ $symbol$version]($style)"
 disabled = false
 symbol = "󰎙 "
 
 [nim]
-style = "fg:blue"
+style = "fg:muted"
 format = "[ $symbol$version]($style)"
 disabled = false
 symbol = "󰆥 "
 
 [rust]
-style = "fg:blue"
+style = "fg:muted"
 format = "[ $symbol$version]($style)"
 disabled = false
 symbol = " "
 
 [scala]
-style = "fg:blue"
+style = "fg:muted"
 format = "[ $symbol$version]($style)"
 disabled = false
 symbol = " "
 
 [python]
-style = "fg:blue"
+style = "fg:muted"
 format = "[ $symbol$version]($style)"
 disabled = false
 symbol = " "
 
 [conda]
-style = "fg:blue"
+style = "fg:muted"
 format = "[ $symbol$environment]($style)"
 disabled = false
 symbol = "🅒 "

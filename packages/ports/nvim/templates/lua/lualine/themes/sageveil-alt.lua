@@ -12,8 +12,8 @@ end
 
 return {
 	normal = {
-		a = { bg = p.cyan, fg = p.black, gui = bold },
-		b = { bg = p.surface, fg = p.cyan },
+		a = { bg = p.green, fg = p.black, gui = bold },
+		b = { bg = p.surface, fg = p.magenta },
 		c = { bg = p.black, fg = p.muted, gui = italic },
 	},
 	insert = {

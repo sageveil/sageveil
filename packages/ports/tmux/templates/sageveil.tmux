@@ -52,14 +52,11 @@ main() {
     sageveil_bg="<%= it.ansi.base.black %>"
     sageveil_fg="<%= it.ansi.base.white %>"
     sageveil_muted_fg="<%= it.extras.muted %>"
-    sageveil_red="<%= it.ansi.base.red %>"
     sageveil_yellow="<%= it.ansi.base.yellow %>"
     sageveil_green="<%= it.ansi.base.green %>"
     sageveil_border="<%= it.extras.border %>"
     sageveil_bgreen="<%= it.ansi.bright.green %>"
     sageveil_magenta="<%= it.ansi.base.magenta %>"
-    sageveil_bred="<%= it.ansi.bright.red %>"
-    sageveil_surface="<%= it.extras.surface %>"
     sageveil_overlay="<%= it.extras.overlay %>"
     sageveil_highlight="<%= it.extras.highlight %>"
     sageveil_dim="<%= it.extras.dim %>"
@@ -76,7 +73,7 @@ main() {
     queue_global_option popup-border-style "fg=$sageveil_border,bg=$sageveil_bg"
 
     queue_global_option message-style "fg=$sageveil_fg,bg=$sageveil_overlay"
-    queue_global_option message-command-style "fg=$sageveil_surface,bg=$sageveil_bred"
+    queue_global_option message-command-style "fg=$sageveil_bg,bg=$sageveil_magenta"
 
     # Pane border thickness: single, double, heavy, simple, number (tmux 3.2+)
     local pane_border_lines
@@ -257,7 +254,7 @@ main() {
     readonly directory_segment="$default_separator#[fg=$sageveil_dim]$current_folder_icon#[fg=$sageveil_border]$right_separator#[fg=$sageveil_muted_fg]#{b:pane_current_path}"
 
     local prefix_indicator_segment
-    readonly prefix_indicator_segment="#{?client_prefix,#[fg=$sageveil_red]$prefix_icon$default_separator,}"
+    readonly prefix_indicator_segment="#{?client_prefix,#[fg=$sageveil_magenta]$prefix_icon$default_separator,}"
 
     local zoom_indicator_segment
     readonly zoom_indicator_segment="#{?window_zoomed_flag,#[fg=$sageveil_green]$zoom_icon$default_separator,}"
@@ -363,7 +360,7 @@ main() {
     queue_global_option status-left "$final_left"
     queue_global_option status-right "$final_right"
 
-    queue_window_option clock-mode-colour "${sageveil_red}"
+    queue_window_option clock-mode-colour "${sageveil_green}"
     queue_window_option mode-style "bg=${sageveil_highlight}"
 
     tmux "${command_queue[@]}"

@@ -225,14 +225,14 @@ export default function (pi: ExtensionAPI) {
         const sessionName = ctx.sessionManager.getSessionName();
         const gitStatusText = [
           gitStatus.untracked && theme.fg('dim', `?${gitStatus.untracked}`),
-          gitStatus.stashed && theme.fg('syntaxType', `$${gitStatus.stashed}`),
+          gitStatus.stashed && theme.fg('muted', `$${gitStatus.stashed}`),
           gitStatus.modified &&
             theme.fg('syntaxString', `!${gitStatus.modified}`),
           gitStatus.renamed &&
-            theme.fg('syntaxOperator', `»${gitStatus.renamed}`),
+            theme.fg('syntaxNumber', `»${gitStatus.renamed}`),
           gitStatus.deleted && theme.fg('error', `✘${gitStatus.deleted}`),
           gitStatus.staged && theme.fg('success', `+${gitStatus.staged}`),
-          gitStatus.ahead && theme.fg('syntaxOperator', `⇡${gitStatus.ahead}`),
+          gitStatus.ahead && theme.fg('syntaxNumber', `⇡${gitStatus.ahead}`),
           gitStatus.behind && theme.fg('syntaxKeyword', `⇣${gitStatus.behind}`),
         ]
           .filter(Boolean)
@@ -264,7 +264,7 @@ export default function (pi: ExtensionAPI) {
             theme.fg('muted', context),
           config.statusline.model &&
             theme.fg(
-              'syntaxType',
+              'muted',
               ctx.model?.reasoning
                 ? `${model} • ${pi.getThinkingLevel()}`
                 : model,

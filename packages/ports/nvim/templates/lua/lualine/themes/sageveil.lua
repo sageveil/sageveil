@@ -9,7 +9,7 @@ local bg = transparent and "NONE" or p.black
 
 return {
 	normal = {
-		a = { bg = bg, fg = p.cyan, gui = bold },
+		a = { bg = bg, fg = p.green, gui = bold },
 		b = { bg = bg, fg = p.magenta },
 		c = { bg = bg, fg = p.muted, gui = italic },
 	},
@@ -26,8 +26,8 @@ return {
 		a = { bg = bg, fg = p.red, gui = bold },
 	},
 	inactive = {
-		a = { bg = bg, fg = p.cyan, gui = bold },
-		b = { bg = bg, fg = p.magenta },
+		a = { bg = bg, fg = p.dim, gui = bold },
+		b = { bg = bg, fg = p.dim },
 		c = { bg = bg, fg = p.dim, gui = italic },
 	},
 }

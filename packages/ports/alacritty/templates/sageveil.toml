@@ -28,7 +28,7 @@ text = "<%= it.ansi.base.white %>"
 background = "<%= it.extras.highlight %>"
 
 [colors.hints.start]
-foreground = "<%= it.extras.muted %>"
+foreground = "<%= it.ansi.base.magenta %>"
 background = "<%= it.extras.surface %>"
 
 [colors.hints.end]
